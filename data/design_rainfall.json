@@ -1,0 +1,16 @@
+{
+  "source": "Abdelkarim, A., Gaber, A.F.D., Youssef, A.M., Pradhan, B. (2019). Flood Hazard Assessment of the Urban Area of Tabuk City, Kingdom of Saudi Arabia by Integrating Spatial-Based Hydrologic and Hydrodynamic Modeling. Sensors 19(5), 1024. https://doi.org/10.3390/s19051024",
+  "table": "Table 2 - rainfall depths of different return periods at Tabuk station (TB001)",
+  "station": "Tabuk Meteorological Station TB001",
+  "record_period": "1965-2004 (38 years), Ministry of Water and Electricity / General Presidency of Meteorology and Environmental Protection",
+  "distribution": "log-normal (best fit per the source)",
+  "duration": "24 h",
+  "units": "mm",
+  "return_period_depths_mm": {"2": 7.74, "3": 11.5, "5": 16.8, "10": 25.1, "20": 35.0, "50": 51.0, "100": 65.5},
+  "interpolated_25y_mm": 42.4,
+  "interpolation_note": "25-year depth obtained by log-log interpolation between the published 20-year (35.0 mm) and 50-year (51.0 mm) values",
+  "cross_check_open_data": {
+    "dataset": "ERA5-Land daily precipitation, grid point 28.20N 36.80E, 1981-2025, via Open-Meteo historical API (https://archive-api.open-meteo.com/v1/archive)",
+    "note": "used only as an independent check of the frequency-analysis shape and as a stated limitation; reanalysis smooths convective extremes"
+  }
+}

@@ -1,0 +1,23 @@
+{
+ "basin_name": "Wadi Abu Nashifa system - south-eastern tributary entering Tabuk",
+ "outlet": [
+  36.73292,
+  28.37042
+ ],
+ "area_km2": 1235.5,
+ "area_utm_km2": 1089.3,
+ "elev_min_m": 785.9,
+ "elev_max_m": 1482.9,
+ "elev_mean_m": 993.8,
+ "relief_m": 696.9,
+ "mean_slope_m_per_m": 0.0855,
+ "median_slope_m_per_m": 0.0602,
+ "main_channel_km": 96.93,
+ "drainage_density_km_per_km2": 0.506,
+ "source_point": [
+  36.87208,
+  27.75875
+ ],
+ "raster_cells": 143564,
+ "cell_area_km2": 0.00861
+}

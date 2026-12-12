@@ -50,8 +50,11 @@ cross-sections.
 | `figures/fig04_xsections.png` | Representative cross-sections with modelled water surfaces |
 | `figures/fig05_hydrograph.png` | Design storm and outlet hydrographs |
 
-Full report: [`report/Tabuk_Flood_Study_Report.pdf`](report/Tabuk_Flood_Study_Report.pdf)
-(English, with a one-page Arabic summary).
+Reports:
+
+- [`report/Tabuk_Flood_Study_Report.pdf`](report/Tabuk_Flood_Study_Report.pdf) - English, with a one-page Arabic summary.
+- [`report/Tabuk_Flood_Study_Report_AR.pdf`](report/Tabuk_Flood_Study_Report_AR.pdf) - full Arabic edition,
+  the same sections, tables and five figures with Arabic captions (RTL).
 
 ## Repository layout
 
@@ -60,7 +63,7 @@ code/            the pipeline, run in order
 data/            design rainfall table and the country outline used for the locator map
 figures/         output figures
 work/            (generated) numpy arrays, JSON results, intermediate rasters
-report/          the PDF report
+report/          the PDF reports (English and Arabic)
 ```
 
 ## Reproducing
